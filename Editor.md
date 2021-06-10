@@ -24,9 +24,9 @@ new B
 ~~~
 
 ## TreasureEditor 宝藏编辑器
-MapRange 0x00-0xEF：all map(world map included)
-地图范围 0x00-0xEF：所有地图（包括世界地图）
-see ~~~ me.afoolslove.metalmaxre.editor.treasure.Treasure ~~~
+MapRange 0x00-0xEF：all map(world map included)  
+地图范围 0x00-0xEF：所有地图（包括世界地图）  
+see ```me.afoolslove.metalmaxre.editor.treasure.Treasure```
 
 ~~~java
 // get map
